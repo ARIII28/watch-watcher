@@ -26462,3 +26462,35 @@ Stacktrace:
 	KERNEL32!BaseThreadInitThunk [0x7fffbec8dd37+17]
 	ntdll!RtlUserThreadStart [0x7fffbfa5f2bc+2c]
 
+2026-12-08 10:01:54,468 - INFO - ====== WebDriver manager ======
+2026-12-08 10:01:55,128 - INFO - Get LATEST chromedriver version for google-chrome
+2026-12-08 10:01:55,158 - INFO - There is no [win64] chromedriver "158.0.8127.107" for browser google-chrome "158.0.8127" in cache
+2026-12-08 10:01:55,469 - INFO - There is no [win64] chromedriver "158.0.8127.107" for browser google-chrome "158.0.8127" in cache
+2026-12-08 10:01:55,469 - INFO - Get LATEST chromedriver version for google-chrome
+2026-12-08 10:01:55,553 - INFO - WebDriver version 158.0.8127.107 selected
+2026-12-08 10:01:55,559 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.107/win64/chromedriver-win64.zip
+2026-12-08 10:01:55,559 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.107/win64/chromedriver-win64.zip
+2026-12-08 10:01:55,606 - INFO - Driver downloading response is 200
+2026-12-08 10:01:55,781 - INFO - Driver has been saved in cache [C:\Users\runneradmin\.wdm\drivers\chromedriver\win64\158.0.8127.107]
+2026-12-08 10:02:24,062 - ERROR - Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6a4832c85+4705]
+	chromedriver!(No symbol) [0x7ff6a4734b20]
+	chromedriver!(No symbol) [0x7ff6a45a4313]
+	chromedriver!GetHandleVerifier [0x7ff6a4dafb11+581591]
+	chromedriver!GetHandleVerifier [0x7ff6a4dafd6c+5817ec]
+	chromedriver!GetHandleVerifier [0x7ff6a4dde117+5afb97]
+	chromedriver!(No symbol) [0x7ff6a45d8551]
+	chromedriver!(No symbol) [0x7ff6a45bd3f1]
+	chromedriver!(No symbol) [0x7ff6a45be723]
+	chromedriver!GetHandleVerifier [0x7ff6a4c96cdf+46875f]
+	chromedriver!GetHandleVerifier [0x7ff6a4cb83b8+489e38]
+	chromedriver!GetHandleVerifier [0x7ff6a4caca88+47e508]
+	chromedriver!GetHandleVerifier [0x7ff6a495aede+12c95e]
+	chromedriver!(No symbol) [0x7ff6a4744003]
+	chromedriver!(No symbol) [0x7ff6a473ebd4]
+	chromedriver!(No symbol) [0x7ff6a473ed64]
+	chromedriver!(No symbol) [0x7ff6a472796c]
+	KERNEL32!BaseThreadInitThunk [0x7ffa887edd37+17]
+	ntdll!RtlUserThreadStart [0x7ffa8975f2bc+2c]
+
